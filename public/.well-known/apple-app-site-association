@@ -1,0 +1,18 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["32R3YRS5WJ.me.fridman.weightme"],
+        "components": [
+          {
+            "/": "/mida/auth/callback",
+            "comment": "Sign in with ChatGPT returns to the Mida app here."
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["32R3YRS5WJ.me.fridman.weightme"]
+  }
+}
